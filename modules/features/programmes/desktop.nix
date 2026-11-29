@@ -64,7 +64,7 @@
       wineWow64Packages.stable # Wine
 
       ## Productivity
-      audacity
+      unstable.audacity
       pkgsRocm.blender
       kicad
 
