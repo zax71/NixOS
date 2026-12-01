@@ -54,7 +54,7 @@
       libreoffice
       hunspell # Libreoffice spell checker
       obsidian
-      zotero
+      # zotero Maybe causing issues building firefox https://github.com/NixOS/nixpkgs/issues/595119
       texliveFull
       unstable.typst
       unstable.tinymist # Typst LSP
