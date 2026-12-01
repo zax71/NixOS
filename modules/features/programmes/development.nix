@@ -30,6 +30,8 @@
       # Dev tools
       gh
       devenv
+      subversionClient # For JOSM
+      ant # Ancient Java build tool for JOSM
 
       ## IDE
       godot
