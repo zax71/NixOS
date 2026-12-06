@@ -22,6 +22,7 @@
 
       ## Browsers
       firefox
+      librewolf # Privacy, but at what cost...
       epiphany # Ugh, webkit
       chromium # Web dev is great...STOP BEING MY DEFAULT BROWSER FFS
 
