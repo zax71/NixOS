@@ -4,7 +4,6 @@
     {
       programs.rofi = {
         enable = true;
-        terminal = "kitty";
         plugins = [
           pkgs.rofi-emoji
           pkgs.rofi-calc
@@ -128,7 +127,8 @@
               border-color = mkLiteral "@foreground";
             };
           };
-        extraConfig = {
+        settings = {
+          terminal = "kitty";
           modi = "run,ssh,drun,calc";
           display-ssh = "";
           display-run = "";

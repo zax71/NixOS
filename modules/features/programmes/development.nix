@@ -37,8 +37,8 @@
       ## IDE
       godot
       jetbrains.idea
-      android-studio
-      android-tools
+      #android-studio # Removed as I don't do Android dev any more and they're not light
+      #android-tools
       thonny
       unstable.bruno # Web request IDE
       # unstable.yaak # Web request IDE
