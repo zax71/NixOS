@@ -36,6 +36,11 @@
       # No following nixpkgs as I'm using Cachix
     };
 
+    playit-nixos-module = {
+      url = "github:pedorich-n/playit-nixos-module";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # Stuff for Dendritic
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";

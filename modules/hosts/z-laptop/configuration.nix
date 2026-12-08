@@ -20,6 +20,7 @@
         shares
         virtualisation
         networking
+        #playit
 
         keyring
 
