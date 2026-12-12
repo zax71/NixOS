@@ -89,6 +89,7 @@
         screenshots
         kitty
         vscodium
+        openscad
       ];
 
       home = {
