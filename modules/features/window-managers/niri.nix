@@ -167,21 +167,23 @@
             "Mod+Ctrl+WheelScrollUp".focus-workspace-up = { };
           };
           outputs = {
-            "HDMI-A-1" = {
+            "DP-2" = {
               position = _: {
                 props = {
-                  x = 1920;
+                  x = 2560;
                   y = 0;
                 };
+                mode = "2560x1440@119.998";
               };
             };
 
-            "DP-1" = {
+            "DP-3" = {
               position = _: {
                 props = {
                   x = 0;
                   y = 0;
                 };
+                mode = "2560x1440@119.998";
               };
             };
           };
