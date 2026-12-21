@@ -22,7 +22,7 @@
         jdk11 = pkgs.jdk11;
         jdk8 = pkgs.jdk8;
       };
-      package = pkgs.jdk21;
+      package = pkgs.jdk25;
     };
 
     virtualisation.docker.enable = true;
