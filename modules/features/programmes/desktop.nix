@@ -49,7 +49,6 @@
       kdePackages.okular # PDF viewer
       kdePackages.skanpage # Scanning
       kdePackages.ark # Archive manager
-      nautilus # File manager
 
       ## Writing
       libreoffice

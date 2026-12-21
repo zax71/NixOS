@@ -16,8 +16,10 @@
         bluetooth
         nix-options
         niri
-        shares
+        #shares
         virtualisation
+        networking
+        file-manager
 
         keyring
 
