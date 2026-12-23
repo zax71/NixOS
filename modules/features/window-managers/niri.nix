@@ -21,6 +21,10 @@
       self',
       ...
     }:
+    let
+      left_display = "DP-3";
+      right_display = "DP-2";
+    in
     {
       packages.myNiri = inputs.wrapper-modules.wrappers.niri.wrap {
         inherit pkgs; # THIS PART IS VERY IMPORTAINT, I FORGOT IT IN THE VIDEO!!!
@@ -63,7 +67,7 @@
 
           workspaces = {
             "chat" = {
-              open-on-output = "HDMI-1";
+              open-on-output = left_display;
             };
           };
 
@@ -167,7 +171,7 @@
             "Mod+Ctrl+WheelScrollUp".focus-workspace-up = { };
           };
           outputs = {
-            "DP-2" = {
+            "${right_display}" = {
               position = _: {
                 props = {
                   x = 2560;
@@ -177,7 +181,7 @@
               mode = "2560x1440@119.998";
             };
 
-            "DP-3" = {
+            "${left_display}" = {
               position = _: {
                 props = {
                   x = 0;
