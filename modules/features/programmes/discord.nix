@@ -7,12 +7,13 @@
       programs.nixcord = {
         enable = true;
 
-        discord = {
+        discord.electron = {
+          enable = true;
           commandLineArgs = [
             "--enable-wayland-ime"
           ];
-          vencord.enable = true;
-          openASAR.enable = false;
+          clientMod = "vencord";
+          #openASAR.enable = false;
         };
         config = {
           themeLinks = [
