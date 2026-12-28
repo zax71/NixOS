@@ -1,5 +1,9 @@
-{
+{ self, ... }: {
   flake.modules.nixos.desktopProgrammes = { pkgs, ... }: {
+
+    imports = with self.modules.nixos; [
+      firefox
+    ];
 
     programs.dconf.enable = true;
     hardware.opentabletdriver.enable = true;
@@ -21,7 +25,7 @@
     environment.systemPackages = with pkgs; [
 
       ## Browsers
-      firefox
+      # firefox
       librewolf # Privacy, but at what cost...
       epiphany # Ugh, webkit
       chromium # Web dev is great...STOP BEING MY DEFAULT BROWSER FFS
