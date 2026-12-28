@@ -20,6 +20,7 @@
         virtualisation
         networking
         file-manager
+        playit
 
         keyring
 
