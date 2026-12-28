@@ -53,7 +53,7 @@ widget_order = [
         [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
         background = true
         background_color = "surface"
-        background_opacity = 0.80000000000000004
+        background_opacity = 0.8
         background_padding = 10
         background_radius = 12
         color = "primary"
@@ -208,11 +208,11 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 960.0
-    cy = 898.0
+    cx = 640.0
+    cy = 598.6666870117188
     output = "HDMI-A-1"
-    placement_height = 1080.0
-    placement_width = 1920.0
+    placement_height = 720.0
+    placement_width = 1280.0
     rotation = 0.0
     type = "login_box"
 
@@ -301,7 +301,7 @@ per_monitor_directories = true
     path = "/home/zax/nixos/config/wallpapers/left/sunsetV2.png"
 
     [wallpaper.last]
-    path = "/home/zax/nixos/config/wallpapers/left/sunsetV2.png"
+    path = "/home/zax/nixos/config/wallpapers/right/sunsetV2.png"
 
     [wallpaper.monitor.DP-1]
     directory = "/home/zax/nixos/config/wallpapers/left"
@@ -311,6 +311,9 @@ per_monitor_directories = true
 
     [wallpaper.monitors.DP-1]
     path = "/home/zax/nixos/config/wallpapers/left/sunsetV2.png"
+
+    [wallpaper.monitors.DP-2]
+    path = "/home/zax/nixos/config/wallpapers/right/sunsetV2.png"
 
     [wallpaper.monitors.DP-3]
     path = "/home/zax/nixos/config/wallpapers/left/sunsetV2.png"
