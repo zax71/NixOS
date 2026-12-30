@@ -38,7 +38,7 @@
       presenterm # CLI presentation tool
       dust # disk usage tool
       ripgrep
-
+      ghostscript # PDF tools, mainly compression
     ];
   };
 }
